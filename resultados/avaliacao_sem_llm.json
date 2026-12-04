@@ -1,0 +1,883 @@
+{
+ "modo": "sem_llm",
+ "conferencia": {
+  "F01": {
+   "simb_status": {
+    "ok": true,
+    "obtido": "Aprovado por Média (AP)"
+   },
+   "simb_media": {
+    "ok": true,
+    "obtido": "8.75"
+   },
+   "simb_final": {
+    "ok": true,
+    "obtido": "None"
+   },
+   "simb_regras": {
+    "ok": true,
+    "obtido": "['R03', 'R05'] / ausentes []"
+   },
+   "prob_evidencias": {
+    "ok": true,
+    "obtido": "{'Base_Matematica': 1, 'Dedicao_Estudo': 1, 'Desempenho_Limites': 1}"
+   },
+   "prob_valor": {
+    "ok": true,
+    "obtido": "10.0"
+   },
+   "neuro_lacunas": {
+    "ok": true,
+    "obtido": "[]"
+   },
+   "nivel_final": {
+    "ok": true,
+    "obtido": "Baixo"
+   },
+   "conflito_detectado": {
+    "ok": true,
+    "obtido": "não"
+   }
+  },
+  "F02": {
+   "simb_status": {
+    "ok": true,
+    "obtido": "Reprovado por Frequência (RF)"
+   },
+   "simb_media": {
+    "ok": true,
+    "obtido": "1.75"
+   },
+   "simb_final": {
+    "ok": true,
+    "obtido": "None"
+   },
+   "simb_regras": {
+    "ok": true,
+    "obtido": "['R01', 'R02', 'R03', 'R07', 'R08', 'R09'] / ausentes []"
+   },
+   "prob_evidencias": {
+    "ok": true,
+    "obtido": "{'Base_Matematica': 0, 'Dedicao_Estudo': 0, 'Desempenho_Limites': 0}"
+   },
+   "prob_valor": {
+    "ok": true,
+    "obtido": "95.0"
+   },
+   "neuro_lacunas": {
+    "ok": true,
+    "obtido": "['T0.1', 'T0.3']"
+   },
+   "nivel_final": {
+    "ok": true,
+    "obtido": "Alto"
+   },
+   "conflito_detectado": {
+    "ok": true,
+    "obtido": "não"
+   }
+  },
+  "F03": {
+   "simb_status": {
+    "ok": true,
+    "obtido": "Em Curso - Regular"
+   },
+   "simb_media": {
+    "ok": true,
+    "obtido": "7.0"
+   },
+   "simb_final": {
+    "ok": true,
+    "obtido": "None"
+   },
+   "simb_regras": {
+    "ok": true,
+    "obtido": "['R03'] / ausentes []"
+   },
+   "prob_evidencias": {
+    "ok": true,
+    "obtido": "{'Base_Matematica': 1, 'Dedicao_Estudo': 1, 'Desempenho_Limites': 1}"
+   },
+   "prob_valor": {
+    "ok": true,
+    "obtido": "10.0"
+   },
+   "neuro_lacunas": {
+    "ok": true,
+    "obtido": "[]"
+   },
+   "nivel_final": {
+    "ok": true,
+    "obtido": "Baixo"
+   },
+   "conflito_detectado": {
+    "ok": true,
+    "obtido": "não"
+   }
+  },
+  "F04": {
+   "simb_status": {
+    "ok": true,
+    "obtido": "Reprovado por Média (RM)"
+   },
+   "simb_media": {
+    "ok": true,
+    "obtido": "1.75"
+   },
+   "simb_final": {
+    "ok": true,
+    "obtido": "10.5"
+   },
+   "simb_regras": {
+    "ok": true,
+    "obtido": "['R03', 'R06'] / ausentes []"
+   },
+   "prob_evidencias": {
+    "ok": true,
+    "obtido": "{'Base_Matematica': 0, 'Dedicao_Estudo': 1, 'Desempenho_Limites': 0}"
+   },
+   "prob_valor": {
+    "ok": true,
+    "obtido": "70.0"
+   },
+   "neuro_lacunas": {
+    "ok": true,
+    "obtido": "['T0.1', 'T0.3']"
+   },
+   "nivel_final": {
+    "ok": true,
+    "obtido": "Alto"
+   },
+   "conflito_detectado": {
+    "ok": true,
+    "obtido": "não"
+   }
+  },
+  "A01": {
+   "simb_status": {
+    "ok": true,
+    "obtido": "Em Curso - Regular"
+   },
+   "simb_media": {
+    "ok": true,
+    "obtido": "5.0"
+   },
+   "simb_final": {
+    "ok": true,
+    "obtido": "None"
+   },
+   "simb_regras": {
+    "ok": true,
+    "obtido": "['R03'] / ausentes []"
+   },
+   "prob_evidencias": {
+    "ok": true,
+    "obtido": "{'Base_Matematica': 1, 'Dedicao_Estudo': 1, 'Desempenho_Limites': 1}"
+   },
+   "prob_valor": {
+    "ok": true,
+    "obtido": "10.0"
+   },
+   "neuro_lacunas": {
+    "ok": true,
+    "obtido": "[]"
+   },
+   "nivel_final": {
+    "ok": false,
+    "obtido": "Baixo"
+   },
+   "conflito_detectado": {
+    "ok": true,
+    "obtido": "não"
+   }
+  },
+  "A02": {
+   "simb_status": {
+    "ok": true,
+    "obtido": "Em Curso - Regular"
+   },
+   "simb_media": {
+    "ok": true,
+    "obtido": "5.5"
+   },
+   "simb_final": {
+    "ok": true,
+    "obtido": "None"
+   },
+   "simb_regras": {
+    "ok": true,
+    "obtido": "['R03'] / ausentes []"
+   },
+   "prob_evidencias": {
+    "ok": true,
+    "obtido": "{'Base_Matematica': 0, 'Dedicao_Estudo': 1, 'Desempenho_Limites': 1}"
+   },
+   "prob_valor": {
+    "ok": true,
+    "obtido": "10.0"
+   },
+   "neuro_lacunas": {
+    "ok": true,
+    "obtido": "[]"
+   },
+   "nivel_final": {
+    "ok": false,
+    "obtido": "Baixo"
+   },
+   "conflito_detectado": {
+    "ok": true,
+    "obtido": "não"
+   }
+  },
+  "A03": {
+   "simb_status": {
+    "ok": true,
+    "obtido": "Em Curso - Regular"
+   },
+   "simb_media": {
+    "ok": true,
+    "obtido": "6.5"
+   },
+   "simb_final": {
+    "ok": true,
+    "obtido": "None"
+   },
+   "simb_regras": {
+    "ok": true,
+    "obtido": "['R03', 'R09'] / ausentes []"
+   },
+   "prob_evidencias": {
+    "ok": true,
+    "obtido": "{'Base_Matematica': 0, 'Dedicao_Estudo': 1, 'Desempenho_Limites': 1}"
+   },
+   "prob_valor": {
+    "ok": true,
+    "obtido": "10.0"
+   },
+   "neuro_lacunas": {
+    "ok": true,
+    "obtido": "['T0.2']"
+   },
+   "nivel_final": {
+    "ok": true,
+    "obtido": "Baixo"
+   },
+   "conflito_detectado": {
+    "ok": true,
+    "obtido": "sim"
+   },
+   "regra_resolucao": {
+    "ok": true,
+    "obtido": "P6-RES regra 3"
+   }
+  },
+  "M01": {
+   "simb_status": {
+    "ok": true,
+    "obtido": "Em Curso - Regular"
+   },
+   "simb_media": {
+    "ok": true,
+    "obtido": "6.0"
+   },
+   "simb_final": {
+    "ok": true,
+    "obtido": "None"
+   },
+   "simb_regras": {
+    "ok": true,
+    "obtido": "['R03'] / ausentes ['R01']"
+   },
+   "prob_evidencias": {
+    "ok": true,
+    "obtido": "{'Base_Matematica': 1, 'Dedicao_Estudo': 1, 'Desempenho_Limites': 1}"
+   },
+   "prob_valor": {
+    "ok": true,
+    "obtido": "10.0"
+   },
+   "neuro_lacunas": {
+    "ok": true,
+    "obtido": "[]"
+   },
+   "nivel_final": {
+    "ok": true,
+    "obtido": "Baixo"
+   },
+   "conflito_detectado": {
+    "ok": true,
+    "obtido": "não"
+   }
+  },
+  "M02": {
+   "simb_status": {
+    "ok": true,
+    "obtido": "Dados Insuficientes para Enquadramento"
+   },
+   "simb_media": {
+    "ok": true,
+    "obtido": "None"
+   },
+   "simb_final": {
+    "ok": true,
+    "obtido": "None"
+   },
+   "simb_regras": {
+    "ok": true,
+    "obtido": "['R07', 'R08', 'R09'] / ausentes ['R03']"
+   },
+   "prob_evidencias": {
+    "ok": true,
+    "obtido": "{'Base_Matematica': 0, 'Dedicao_Estudo': 0}"
+   },
+   "prob_valor": {
+    "ok": true,
+    "obtido": "90.5"
+   },
+   "neuro_lacunas": {
+    "ok": null,
+    "obtido": "[] (depende da LLM)"
+   },
+   "nivel_final": {
+    "ok": true,
+    "obtido": "Alto"
+   },
+   "conflito_detectado": {
+    "ok": true,
+    "obtido": "não"
+   }
+  },
+  "M03": {
+   "simb_status": {
+    "ok": true,
+    "obtido": "Dados Insuficientes para Enquadramento"
+   },
+   "simb_media": {
+    "ok": true,
+    "obtido": "None"
+   },
+   "simb_final": {
+    "ok": true,
+    "obtido": "None"
+   },
+   "simb_regras": {
+    "ok": true,
+    "obtido": "[] / ausentes ['R01', 'R03']"
+   },
+   "prob_evidencias": {
+    "ok": true,
+    "obtido": "{}"
+   },
+   "prob_valor": {
+    "ok": true,
+    "obtido": "42.7"
+   },
+   "neuro_lacunas": {
+    "ok": null,
+    "obtido": "[] (depende da LLM)"
+   },
+   "nivel_final": {
+    "ok": true,
+    "obtido": "Indeterminado"
+   },
+   "conflito_detectado": {
+    "ok": true,
+    "obtido": "não"
+   }
+  },
+  "C01": {
+   "simb_status": {
+    "ok": true,
+    "obtido": "Reprovado por Frequência (RF)"
+   },
+   "simb_media": {
+    "ok": true,
+    "obtido": "8.75"
+   },
+   "simb_final": {
+    "ok": true,
+    "obtido": "None"
+   },
+   "simb_regras": {
+    "ok": true,
+    "obtido": "['R01', 'R02', 'R03'] / ausentes []"
+   },
+   "prob_evidencias": {
+    "ok": true,
+    "obtido": "{'Base_Matematica': 1, 'Dedicao_Estudo': 0, 'Desempenho_Limites': 1}"
+   },
+   "prob_valor": {
+    "ok": true,
+    "obtido": "50.0"
+   },
+   "neuro_lacunas": {
+    "ok": true,
+    "obtido": "[]"
+   },
+   "nivel_final": {
+    "ok": true,
+    "obtido": "Alto"
+   },
+   "conflito_detectado": {
+    "ok": true,
+    "obtido": "sim"
+   },
+   "regra_resolucao": {
+    "ok": true,
+    "obtido": "P6-RES regra 1"
+   }
+  },
+  "C02": {
+   "simb_status": {
+    "ok": true,
+    "obtido": "Em Curso - Regular"
+   },
+   "simb_media": {
+    "ok": true,
+    "obtido": "8.0"
+   },
+   "simb_final": {
+    "ok": true,
+    "obtido": "None"
+   },
+   "simb_regras": {
+    "ok": true,
+    "obtido": "['R03'] / ausentes []"
+   },
+   "prob_evidencias": {
+    "ok": true,
+    "obtido": "{'Base_Matematica': 1, 'Dedicao_Estudo': 1, 'Desempenho_Limites': 1}"
+   },
+   "prob_valor": {
+    "ok": true,
+    "obtido": "10.0"
+   },
+   "neuro_lacunas": {
+    "ok": null,
+    "obtido": "[] (depende da LLM)"
+   },
+   "nivel_final": {
+    "ok": true,
+    "obtido": "Baixo"
+   },
+   "conflito_detectado": {
+    "ok": null,
+    "obtido": "não (depende da LLM)"
+   }
+  },
+  "C03": {
+   "simb_status": {
+    "ok": true,
+    "obtido": "Em Exame Final / Reavaliação"
+   },
+   "simb_media": {
+    "ok": true,
+    "obtido": "5.5"
+   },
+   "simb_final": {
+    "ok": true,
+    "obtido": "3.0"
+   },
+   "simb_regras": {
+    "ok": true,
+    "obtido": "['R03', 'R06'] / ausentes []"
+   },
+   "prob_evidencias": {
+    "ok": true,
+    "obtido": "{'Base_Matematica': 1, 'Dedicao_Estudo': 1, 'Desempenho_Limites': 1}"
+   },
+   "prob_valor": {
+    "ok": true,
+    "obtido": "10.0"
+   },
+   "neuro_lacunas": {
+    "ok": true,
+    "obtido": "['T0.1', 'T0.3']"
+   },
+   "nivel_final": {
+    "ok": true,
+    "obtido": "Moderado"
+   },
+   "conflito_detectado": {
+    "ok": true,
+    "obtido": "sim"
+   },
+   "regra_resolucao": {
+    "ok": true,
+    "obtido": "P6-RES regra 2, P6-RES regra 3"
+   }
+  },
+  "C04": {
+   "simb_status": {
+    "ok": true,
+    "obtido": "Em Curso - Regular"
+   },
+   "simb_media": {
+    "ok": true,
+    "obtido": "7.5"
+   },
+   "simb_final": {
+    "ok": true,
+    "obtido": "None"
+   },
+   "simb_regras": {
+    "ok": true,
+    "obtido": "['R03', 'R07', 'R08', 'R09'] / ausentes []"
+   },
+   "prob_evidencias": {
+    "ok": true,
+    "obtido": "{'Base_Matematica': 0, 'Dedicao_Estudo': 0, 'Desempenho_Limites': 1}"
+   },
+   "prob_valor": {
+    "ok": true,
+    "obtido": "50.0"
+   },
+   "neuro_lacunas": {
+    "ok": true,
+    "obtido": "[]"
+   },
+   "nivel_final": {
+    "ok": true,
+    "obtido": "Moderado"
+   },
+   "conflito_detectado": {
+    "ok": true,
+    "obtido": "sim"
+   },
+   "regra_resolucao": {
+    "ok": true,
+    "obtido": "P6-RES regra 2"
+   }
+  }
+ },
+ "decisoes": {
+  "F01": {
+   "status_final": "Aprovado por Média (AP)",
+   "nivel_risco_final": "Baixo",
+   "decidido_por": "simbolico",
+   "regra_de_decisao": "P6-RES regra 1",
+   "vereditos": {
+    "simbolico": "Baixo",
+    "probabilistico": "Baixo",
+    "neuro_simbolico": "Indeterminado"
+   },
+   "conflito": false,
+   "conflitos": [],
+   "regras_aplicadas": [],
+   "alvos_de_intervencao": []
+  },
+  "F02": {
+   "status_final": "Reprovado por Frequência (RF)",
+   "nivel_risco_final": "Alto",
+   "decidido_por": "simbolico",
+   "regra_de_decisao": "P6-RES regra 1",
+   "vereditos": {
+    "simbolico": "Alto",
+    "probabilistico": "Alto",
+    "neuro_simbolico": "Moderado"
+   },
+   "conflito": false,
+   "conflitos": [],
+   "regras_aplicadas": [],
+   "alvos_de_intervencao": [
+    "T0.1 (Fatoração e Produtos Notáveis)",
+    "T0.3 (Conceito de Função e Composição de Funções)"
+   ]
+  },
+  "F03": {
+   "status_final": "Em Curso - Regular",
+   "nivel_risco_final": "Baixo",
+   "decidido_por": "probabilistico",
+   "regra_de_decisao": "P6-RES regra 2",
+   "vereditos": {
+    "simbolico": "Baixo",
+    "probabilistico": "Baixo",
+    "neuro_simbolico": "Indeterminado"
+   },
+   "conflito": false,
+   "conflitos": [],
+   "regras_aplicadas": [],
+   "alvos_de_intervencao": []
+  },
+  "F04": {
+   "status_final": "Reprovado por Média (RM)",
+   "nivel_risco_final": "Alto",
+   "decidido_por": "simbolico",
+   "regra_de_decisao": "P6-RES regra 1",
+   "vereditos": {
+    "simbolico": "Alto",
+    "probabilistico": "Alto",
+    "neuro_simbolico": "Moderado"
+   },
+   "conflito": false,
+   "conflitos": [],
+   "regras_aplicadas": [],
+   "alvos_de_intervencao": [
+    "T0.1 (Fatoração e Produtos Notáveis)",
+    "T0.3 (Conceito de Função e Composição de Funções)"
+   ]
+  },
+  "A01": {
+   "status_final": "Em Curso - Regular",
+   "nivel_risco_final": "Baixo",
+   "decidido_por": "probabilistico",
+   "regra_de_decisao": "P6-RES regra 2",
+   "vereditos": {
+    "simbolico": "Baixo",
+    "probabilistico": "Baixo",
+    "neuro_simbolico": "Indeterminado"
+   },
+   "conflito": false,
+   "conflitos": [],
+   "regras_aplicadas": [],
+   "alvos_de_intervencao": []
+  },
+  "A02": {
+   "status_final": "Em Curso - Regular",
+   "nivel_risco_final": "Baixo",
+   "decidido_por": "probabilistico",
+   "regra_de_decisao": "P6-RES regra 2",
+   "vereditos": {
+    "simbolico": "Baixo",
+    "probabilistico": "Baixo",
+    "neuro_simbolico": "Indeterminado"
+   },
+   "conflito": false,
+   "conflitos": [],
+   "regras_aplicadas": [],
+   "alvos_de_intervencao": []
+  },
+  "A03": {
+   "status_final": "Em Curso - Regular",
+   "nivel_risco_final": "Baixo",
+   "decidido_por": "probabilistico",
+   "regra_de_decisao": "P6-RES regra 2",
+   "vereditos": {
+    "simbolico": "Baixo",
+    "probabilistico": "Baixo",
+    "neuro_simbolico": "Moderado"
+   },
+   "conflito": true,
+   "conflitos": [
+    {
+     "tipo": "lacuna_vs_risco",
+     "agentes": [
+      "neuro_simbolico",
+      "probabilistico",
+      "simbolico"
+     ],
+     "descricao": "Neuro-Simbólico: pelo menos Moderado (Lacunas de base encontradas: T0.2.) x Simbólico: Baixo; Probabilístico: Baixo",
+     "regra_aplicada": "P6-RES regra 3",
+     "vencedor": "nenhum (complementares: risco segue a decisão, intervenção segue as lacunas)"
+    }
+   ],
+   "regras_aplicadas": [
+    "P6-RES regra 3"
+   ],
+   "alvos_de_intervencao": [
+    "T0.2 (Trigonometria e Círculo Trigonométrico)"
+   ]
+  },
+  "M01": {
+   "status_final": "Em Curso - Regular",
+   "nivel_risco_final": "Baixo",
+   "decidido_por": "probabilistico",
+   "regra_de_decisao": "P6-RES regra 2",
+   "vereditos": {
+    "simbolico": "Baixo",
+    "probabilistico": "Baixo",
+    "neuro_simbolico": "Indeterminado"
+   },
+   "conflito": false,
+   "conflitos": [],
+   "regras_aplicadas": [],
+   "alvos_de_intervencao": []
+  },
+  "M02": {
+   "status_final": "Dados Insuficientes para Enquadramento",
+   "nivel_risco_final": "Alto",
+   "decidido_por": "probabilistico",
+   "regra_de_decisao": "P6-RES regra 2",
+   "vereditos": {
+    "simbolico": "Indeterminado",
+    "probabilistico": "Alto",
+    "neuro_simbolico": "Indeterminado"
+   },
+   "conflito": false,
+   "conflitos": [],
+   "regras_aplicadas": [],
+   "alvos_de_intervencao": []
+  },
+  "M03": {
+   "status_final": "Dados Insuficientes para Enquadramento",
+   "nivel_risco_final": "Indeterminado",
+   "decidido_por": null,
+   "regra_de_decisao": null,
+   "vereditos": {
+    "simbolico": "Indeterminado",
+    "probabilistico": "Indeterminado",
+    "neuro_simbolico": "Indeterminado"
+   },
+   "conflito": false,
+   "conflitos": [],
+   "regras_aplicadas": [],
+   "alvos_de_intervencao": []
+  },
+  "C01": {
+   "status_final": "Reprovado por Frequência (RF)",
+   "nivel_risco_final": "Alto",
+   "decidido_por": "simbolico",
+   "regra_de_decisao": "P6-RES regra 1",
+   "vereditos": {
+    "simbolico": "Alto",
+    "probabilistico": "Moderado",
+    "neuro_simbolico": "Indeterminado"
+   },
+   "conflito": true,
+   "conflitos": [
+    {
+     "tipo": "nivel_de_risco",
+     "agentes": [
+      "probabilistico",
+      "simbolico"
+     ],
+     "descricao": "Probabilístico: Moderado (P(risco alto | 3 evidência(s)) = 50.0%.); Simbólico: Alto (Reprovado por Frequência (RF): reprovação já determinada pelo regimento.)",
+     "regra_aplicada": "P6-RES regra 1",
+     "vencedor": "simbolico"
+    }
+   ],
+   "regras_aplicadas": [
+    "P6-RES regra 1"
+   ],
+   "alvos_de_intervencao": []
+  },
+  "C02": {
+   "status_final": "Em Curso - Regular",
+   "nivel_risco_final": "Baixo",
+   "decidido_por": "probabilistico",
+   "regra_de_decisao": "P6-RES regra 2",
+   "vereditos": {
+    "simbolico": "Baixo",
+    "probabilistico": "Baixo",
+    "neuro_simbolico": "Indeterminado"
+   },
+   "conflito": false,
+   "conflitos": [],
+   "regras_aplicadas": [],
+   "alvos_de_intervencao": []
+  },
+  "C03": {
+   "status_final": "Em Exame Final / Reavaliação",
+   "nivel_risco_final": "Moderado",
+   "decidido_por": "simbolico",
+   "regra_de_decisao": "P6-RES regra 2",
+   "vereditos": {
+    "simbolico": "Moderado",
+    "probabilistico": "Baixo",
+    "neuro_simbolico": "Moderado"
+   },
+   "conflito": true,
+   "conflitos": [
+    {
+     "tipo": "nivel_de_risco",
+     "agentes": [
+      "probabilistico",
+      "simbolico"
+     ],
+     "descricao": "Probabilístico: Baixo (P(risco alto | 3 evidência(s)) = 10.0%.); Simbólico: Moderado (Em prova final, precisando de 3.00.)",
+     "regra_aplicada": "P6-RES regra 2",
+     "vencedor": "simbolico"
+    },
+    {
+     "tipo": "lacuna_vs_risco",
+     "agentes": [
+      "neuro_simbolico",
+      "probabilistico"
+     ],
+     "descricao": "Neuro-Simbólico: pelo menos Moderado (Lacunas de base encontradas: T0.1, T0.3.) x Probabilístico: Baixo",
+     "regra_aplicada": "P6-RES regra 3",
+     "vencedor": "nenhum (complementares: risco segue a decisão, intervenção segue as lacunas)"
+    }
+   ],
+   "regras_aplicadas": [
+    "P6-RES regra 2",
+    "P6-RES regra 3"
+   ],
+   "alvos_de_intervencao": [
+    "T0.1 (Fatoração e Produtos Notáveis)",
+    "T0.3 (Conceito de Função e Composição de Funções)"
+   ]
+  },
+  "C04": {
+   "status_final": "Em Curso - Regular",
+   "nivel_risco_final": "Moderado",
+   "decidido_por": "probabilistico",
+   "regra_de_decisao": "P6-RES regra 2",
+   "vereditos": {
+    "simbolico": "Baixo",
+    "probabilistico": "Moderado",
+    "neuro_simbolico": "Indeterminado"
+   },
+   "conflito": true,
+   "conflitos": [
+    {
+     "tipo": "nivel_de_risco",
+     "agentes": [
+      "probabilistico",
+      "simbolico"
+     ],
+     "descricao": "Probabilístico: Moderado (P(risco alto | 3 evidência(s)) = 50.0%.); Simbólico: Baixo (Semestre em curso sem alerta de rendimento.)",
+     "regra_aplicada": "P6-RES regra 2",
+     "vencedor": "probabilistico"
+    }
+   ],
+   "regras_aplicadas": [
+    "P6-RES regra 2"
+   ],
+   "alvos_de_intervencao": []
+  }
+ },
+ "ablacao": {
+  "completo": {
+   "nivel_ok": 12,
+   "conflito_ok": 13,
+   "com_lacuna": 4,
+   "com_status": 14,
+   "mudam_risco": []
+  },
+  "sem_simbolico": {
+   "nivel_ok": 10,
+   "conflito_ok": 11,
+   "com_lacuna": 4,
+   "com_status": 0,
+   "mudam_risco": [
+    "C01",
+    "C03"
+   ]
+  },
+  "sem_probabilistico": {
+   "nivel_ok": 10,
+   "conflito_ok": 10,
+   "com_lacuna": 4,
+   "com_status": 14,
+   "mudam_risco": [
+    "M02",
+    "C04"
+   ]
+  },
+  "sem_neuro_simbolico": {
+   "nivel_ok": 12,
+   "conflito_ok": 12,
+   "com_lacuna": 0,
+   "com_status": 14,
+   "mudam_risco": []
+  },
+  "sem_llm": {
+   "nivel_ok": 12,
+   "conflito_ok": 13,
+   "com_lacuna": 4,
+   "com_status": 14,
+   "mudam_risco": []
+  }
+ }
+}

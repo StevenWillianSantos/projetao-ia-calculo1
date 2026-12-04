@@ -1,0 +1,44 @@
+{
+ "ffd56ecd98f5f9e5657573346b3961c549f71d6bc8e39d851a9742b5630dd859": {
+  "tarefa": "Neuro-Simbólico/extração",
+  "modelo": "gemini-3.5-flash-lite",
+  "texto": "{\"conceitos_identificados\": []}",
+  "data": "2026-12-03T21:28:24"
+ },
+ "b5d3f68bae1a353ac77f76fcea18888b3399d00ed7135776da7e16d52eaa70c2": {
+  "tarefa": "Neuro-Simbólico/extração",
+  "modelo": "gemini-3.5-flash-lite",
+  "texto": "{\"conceitos_identificados\": [\"T0.2\"]}",
+  "data": "2026-12-03T21:28:35"
+ },
+ "e14aec468a63289617314045c7d9ef371a4f5c0a7b05f3017f65cf9ec615d954": {
+  "tarefa": "Neuro-Simbólico/extração",
+  "modelo": "gemini-3.5-flash-lite",
+  "texto": "```json\n{\"conceitos_identificados\": [\"T1.1\", \"T1.2\", \"T1.3\", \"T4.2\"]}\n```",
+  "data": "2026-12-03T21:28:44"
+ },
+ "9ea91ed2a81eea20ff1e7339d63123c6fd02db3824f85315c2c78e526db1cfc0": {
+  "tarefa": "Neuro-Simbólico/extração",
+  "modelo": "gemini-3.5-flash-lite",
+  "texto": "```json\n{\"conceitos_identificados\": [\"T2.4\"]}\n```",
+  "data": "2026-12-03T21:28:45"
+ },
+ "82c95b5235b1ac8e28b0a5364ba8be56cf5d255ad96087d9529d5fa325ade5b3": {
+  "tarefa": "Neuro-Simbólico/extração",
+  "modelo": "gemini-3.5-flash-lite",
+  "texto": "```json\n{\"conceitos_identificados\": [\"T2.5\", \"T2.6\"]}\n```",
+  "data": "2026-12-03T21:28:48"
+ },
+ "d12fd24f03e10e8332eb029399e271ee8187e8fc0a6eddae6e8e247905ae3855": {
+  "tarefa": "Agente LLM/parecer",
+  "modelo": "gemini-3.5-flash-lite",
+  "texto": "1. **Resumo da situação acadêmica**\nO aluno C01 apresenta uma frequência de 74,0%, o que está abaixo da frequência mínima obrigatória de 75,0% [P1-REG]. Devido a isso, o status do aluno foi definido como Reprovado por Frequência (RF), perdendo o direito regimental de realizar a prova final [P1-REG]. Em relação ao desempenho acadêmico, o aluno obteve P1 (9.0) e P2 (8.5), resultando em uma Média Parcial de 8.75 [P1-REG]. O nível de risco final determinado para o aluno é \"Alto\", conforme a decisão do sistema.\n\n2. **Conflitos entre os agentes e como foram resolvidos**\nHouve um conflito entre o agente probabilístico (que indicava risco moderado de 50,0%) e o agente simbólico (que indicava status de Reprovado por Frequência). O conflito foi resolvido pela **Regra 1** do protocolo de resolução de conflitos, a qual determina que uma situação regimental definitiva (como RF) prevalece sobre qualquer probabilidade [P6-RES]. Portanto, prevaleceu o status regimental definido pelo agente simbólico.\n\n3. **Diagnóstico causal**\nO agente neuro-simbólico não identificou lacunas-raiz ou conceitos avançados afetados no rastreio do aluno C01, mantendo a lista de alvos de intervenção vazia nos diagnósticos apresentados.\n\n4. **Plano de intervenção**\nComo o aluno obteve aprovação nas notas parciais (P1 e P2) mas sofreu reprovação por frequência, as ações de intervenção devem focar em orientação institucional e regularização acadêmica:\n- **Ação 1:** Encaminhar o aluno à coordenação do curso ou secretaria acadêmica para verificar eventuais abonos de falta previstos nas normas institucionais.\n- **Ação 2:** Orientar o estudante quanto aos procedimentos de solicitação de regime de dependência, adaptação ou repetição da disciplina nos semestres subsequentes.\n- **Ação 3:** Realizar uma conversa de acolhimento e orientação acadêmica para reforçar a importância do controle de frequência nas disciplinas presenciais dos próximos semestres.\n\n5. **Mensagem ao aluno**\nPrezado(a) aluno(a), parabéns pelo seu excelente desempenho nas avaliações parciais (com média 8.75), o que demonstra seu pleno domínio dos conteúdos de Cálculo 1. No entanto, informamos que a sua frequência final ficou em 74,0%, abaixo do limite obrigatório de 75,0% estabelecido pelo regimento da instituição [P1-REG]. Por esse motivo, você foi Reprovado por Frequência (RF), o que impede a realização da prova final e a validação da disciplina neste período. Recomendamos que procure a coordenação do curso para orientações sobre os próximos passos na sua trajetória acadêmica.",
+  "data": "2026-12-03T21:30:32"
+ },
+ "f22bcf09f74968f21b1455ddf938a54ab77959fe25cffe1ce367b6bca1ce1bbc": {
+  "tarefa": "Agente LLM/parecer",
+  "modelo": "gemini-3.5-flash-lite",
+  "texto": "Com base nos protocolos do sistema e nos diagnósticos fornecidos para o aluno C02, apresento o parecer justificando a decisão tomada:\n\n1. **Resumo da situação acadêmica**\n- O aluno encontra-se com o status \"Em Curso - Regular\" e nível de risco final **Baixo**.\n- A frequência registrada é de 92,0%, cumprindo a exigência de frequência mínima obrigatória de 75% [P1-REG].\n- Apenas uma avaliação foi lançada até o momento (P1 = 8,0, e P2 pendente), resultando em uma média provisória de 8,00 [P1-REG]. Como a nota é maior ou igual a 5,0 com uma AB pendente, o aluno necessita de 6,00 na AB pendente para atingir a média 7,0 [P1-REG].\n- A entrega de listas de exercícios está em 85,0%, o que supera o indicador de 50% de engajamento [P2-ENG].\n- A probabilidade de risco de reprovação calculada pela rede Bayesiana é de 10,0%, classificada como faixa \"Baixo\" (< 30%) [P5-BAYES].\n\n2. **Conflitos entre os agentes e como foram resolvidos**\n- Houve um conflito do tipo `lacuna_vs_risco` entre o agente neuro-simbólico (que apontou lacunas de base) e os agentes simbólico e probabilístico (que indicaram risco baixo). \n- Esse conflito foi resolvido pela **Regra 3 do protocolo de resolução de conflitos** [P6-RES], que estabelece que as lacunas apontadas pelo agente neuro-simbólico não mudam o nível de risco, mas definem onde intervir. Portanto, os agentes atuaram de forma complementar: o risco seguiu a decisão dos demais agentes e as intervenções seguiram as lacunas mapeadas [P6-RES].\n\n3. **Diagnóstico causal**\n- O agente neuro-simbólico identificou dificuldades que afetam conceitos avançados como T2.5 (Regra da Cadeia) e T2.6 (Derivação implícita) [P4-ONT].\n- Foram encontradas lacunas-raiz na Unidade 0: T0.1 (Fatoração e Produtos Notáveis) e T0.3 (Conceito de Função e Composição de Funções) [P4-ONT].\n\n4. **Plano de intervenção**\nCom base nas lacunas-raiz identificadas pelo agente neuro-simbólico [P6-RES]:\n- **Ação 1:** Direcionar o aluno para atividades de nivelamento focadas em T0.1 (Fatoração e Produtos Notáveis) e T0.3 (Conceito de Função e Composição de Funções) [P4-ONT].\n- **Ação 2:** Oferecer atendimento com monitoria acadêmica para revisar o encadeamento causal que antecede a Regra da Cadeia (T2.5) e a Derivação implícita (T2.6) [P4-ONT].\n- **Ação 3:** Manter o acompanhamento regular da entrega de listas e do acesso ao Moodle, visto que o engajamento atual do aluno está positivo [P2-ENG].\n\n5. **Mensagem ao aluno**\nParabéns pelo bom desempenho acadêmico até aqui! Você manteve uma excelente frequência (92,0%) [P1-REG], um bom engajamento nas listas de exercícios (85,0%) [P2-ENG] e obteve uma ótima nota na P1 (8,0) [P1-REG]. Para garantir que você continue indo bem nos tópicos mais avançados de derivadas, como a Regra da Cadeia e a Derivação implícita, identificamos que seria muito útil revisar alguns conceitos fundamentais da base do Ensino Médio, especificamente T0.1 (Fatoração e Produtos Notáveis) e T0.3 (Conceito de Função e Composição de Funções) [P4-ONT]. Aproveite o suporte da monitoria para fortalecer esses pontos e seguir firme rumo à aprovação!",
+  "data": "2026-12-03T21:32:27"
+ }
+}

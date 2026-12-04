@@ -1,0 +1,400 @@
+{
+  "versao": "1.0",
+  "descricao": "Base de casos sintéticos para o sistema multiagente de diagnóstico em Cálculo 1. Todos os alunos são fictícios.",
+  "convencoes": {
+    "dados_aluno": "Mesmo formato aceito por AgenteOrquestradorLLM.orquestrar_analise(). Campos ausentes representam dados faltantes de verdade.",
+    "topicos": "IDs da ontologia CSV/ontologia_calculo1.csv (ex.: T2.5 = Regra da Cadeia; T0.x = base do Ensino Médio).",
+    "gabarito_por_agente": "Saída que cada agente DEVE produzir segundo o seu próprio protocolo (verifica a implementação).",
+    "gabarito_consolidado": "Decisão final esperada de um especialista humano combinando tudo (verifica o sistema).",
+    "nivel_risco_final": "Nível de risco final esperado (Baixo, Moderado, Alto ou Indeterminado), comparado com a decisão do sistema.",
+    "faixas_risco": {"Baixo": "< 30%", "Moderado": "30% a 60%", "Alto": "> 60%"},
+    "regras_disparadas": "IDs das regras do agente simbólico marcadas como [DISPARADA] ou [PARCIAL] no rastro.",
+    "regras_dado_ausente": "IDs das regras marcadas como [DADO_AUSENTE] no rastro.",
+    "nota_necessaria_final": "14 - (AB1 + AB2), só quando a média fica abaixo de 7 com as duas notas lançadas; acima de 10 significa reprovação por média.",
+    "fontes": "IDs dos protocolos descritos em casos/PROTOCOLOS_E_GABARITO.md."
+  },
+  "casos": [
+    {
+      "id": "F01",
+      "categoria": "facil",
+      "titulo": "Aluno exemplar, aprovado por média",
+      "dados_aluno": {
+        "aluno_id": "F01",
+        "meta_dados": {"frequencia_percentual": 95.0, "listas_entregues_pct": 90.0, "acessos_moodle_semanais": 6},
+        "diagnostico_inicial": {"fatoracao_produtos_notaveis": 8.5},
+        "avaliacoes": {"P1_limites": 8.5, "P2_derivadas": 9.0},
+        "diagnostico_conceitual": {"topicos_com_dificuldade": []}
+      },
+      "gabarito": {
+        "simbolico": {"status_regimental": "Aprovado por Média (AP)", "media_parcial": 8.75, "nota_necessaria_final": null, "regras_disparadas": ["R03", "R05"], "regras_dado_ausente": []},
+        "probabilistico": {"evidencias": {"Base_Matematica": 1, "Dedicao_Estudo": 1, "Desempenho_Limites": 1}, "probabilidade_referencia_pct": 10.0, "faixa": "Baixo"},
+        "neuro_simbolico": {"conceitos_relato_aceitos": [], "lacunas_raiz": []},
+        "consolidado": {
+          "nivel_risco_final": "Baixo",
+          "situacao_final": "Aprovado por média",
+          "risco_final": "Baixo",
+          "intervencao": "Nenhuma intervenção necessária.",
+          "conflito": null
+        }
+      },
+      "fontes": ["P1-REG", "P2-ENG", "P5-BAYES"]
+    },
+    {
+      "id": "F02",
+      "categoria": "facil",
+      "titulo": "Reprovação clara por frequência e por nota",
+      "dados_aluno": {
+        "aluno_id": "F02",
+        "meta_dados": {"frequencia_percentual": 50.0, "listas_entregues_pct": 10.0, "acessos_moodle_semanais": 0},
+        "diagnostico_inicial": {"fatoracao_produtos_notaveis": 2.0},
+        "avaliacoes": {"P1_limites": 2.0, "P2_derivadas": 1.5},
+        "diagnostico_conceitual": {"topicos_com_dificuldade": ["T1.3", "T2.5"]}
+      },
+      "gabarito": {
+        "simbolico": {"status_regimental": "Reprovado por Frequência (RF)", "media_parcial": 1.75, "nota_necessaria_final": null, "regras_disparadas": ["R01", "R02", "R03", "R07", "R08", "R09"], "regras_dado_ausente": []},
+        "probabilistico": {"evidencias": {"Base_Matematica": 0, "Dedicao_Estudo": 0, "Desempenho_Limites": 0}, "probabilidade_referencia_pct": 95.0, "faixa": "Alto"},
+        "neuro_simbolico": {"conceitos_relato_aceitos": [], "lacunas_raiz": ["T0.1", "T0.3"]},
+        "consolidado": {
+          "nivel_risco_final": "Alto",
+          "situacao_final": "Reprovado por frequência (também insuficiente em nota)",
+          "risco_final": "Alto",
+          "intervencao": "Nivelamento em Fatoração (T0.1) e Funções/Composição (T0.3) antes de recursar; acolhimento para investigar a baixa frequência.",
+          "conflito": null
+        }
+      },
+      "fontes": ["P1-REG", "P2-ENG", "P3-DIAG", "P4-ONT", "P5-BAYES"]
+    },
+    {
+      "id": "F03",
+      "categoria": "facil",
+      "titulo": "Semestre em curso, aluno regular",
+      "dados_aluno": {
+        "aluno_id": "F03",
+        "meta_dados": {"frequencia_percentual": 85.0, "listas_entregues_pct": 70.0, "acessos_moodle_semanais": 4},
+        "diagnostico_inicial": {"fatoracao_produtos_notaveis": 7.0},
+        "avaliacoes": {"P1_limites": 7.0, "P2_derivadas": null},
+        "diagnostico_conceitual": {"topicos_com_dificuldade": []}
+      },
+      "gabarito": {
+        "simbolico": {"status_regimental": "Em Curso - Regular", "media_parcial": 7.0, "nota_necessaria_final": null, "regras_disparadas": ["R03"], "regras_dado_ausente": []},
+        "probabilistico": {"evidencias": {"Base_Matematica": 1, "Dedicao_Estudo": 1, "Desempenho_Limites": 1}, "probabilidade_referencia_pct": 10.0, "faixa": "Baixo"},
+        "neuro_simbolico": {"conceitos_relato_aceitos": [], "lacunas_raiz": []},
+        "consolidado": {
+          "nivel_risco_final": "Baixo",
+          "situacao_final": "Em curso, regular",
+          "risco_final": "Baixo",
+          "intervencao": "Nenhuma; manter acompanhamento até a P2.",
+          "conflito": null
+        }
+      },
+      "fontes": ["P1-REG", "P2-ENG", "P5-BAYES"]
+    },
+    {
+      "id": "F04",
+      "categoria": "facil",
+      "titulo": "Reprovado por média: nem a nota máxima na final basta",
+      "dados_aluno": {
+        "aluno_id": "F04",
+        "meta_dados": {"frequencia_percentual": 90.0, "listas_entregues_pct": 60.0, "acessos_moodle_semanais": 3},
+        "diagnostico_inicial": {"fatoracao_produtos_notaveis": 5.0},
+        "avaliacoes": {"P1_limites": 2.0, "P2_derivadas": 1.5},
+        "diagnostico_conceitual": {"topicos_com_dificuldade": ["T1.3"]}
+      },
+      "gabarito": {
+        "simbolico": {"status_regimental": "Reprovado por Média (RM)", "media_parcial": 1.75, "nota_necessaria_final": 10.5, "regras_disparadas": ["R03", "R06"], "regras_dado_ausente": []},
+        "probabilistico": {"evidencias": {"Base_Matematica": 0, "Dedicao_Estudo": 1, "Desempenho_Limites": 0}, "probabilidade_referencia_pct": 70.0, "faixa": "Alto"},
+        "neuro_simbolico": {"conceitos_relato_aceitos": [], "lacunas_raiz": ["T0.1", "T0.3"]},
+        "consolidado": {
+          "nivel_risco_final": "Alto",
+          "situacao_final": "Reprovado por média (precisaria de 10.5 na final)",
+          "risco_final": "Alto",
+          "intervencao": "Nivelamento em Fatoração (T0.1) e Funções (T0.3) antes de recursar. Frequência e listas estão regulares: o problema é de conteúdo, não de engajamento.",
+          "conflito": null
+        }
+      },
+      "fontes": ["P1-REG", "P3-DIAG", "P4-ONT", "P5-BAYES"]
+    },
+    {
+      "id": "A01",
+      "categoria": "ambiguo",
+      "titulo": "Todos os indicadores exatamente no limiar",
+      "dados_aluno": {
+        "aluno_id": "A01",
+        "meta_dados": {"frequencia_percentual": 75.0, "listas_entregues_pct": 50.0, "acessos_moodle_semanais": 3},
+        "diagnostico_inicial": {"fatoracao_produtos_notaveis": 6.0},
+        "avaliacoes": {"P1_limites": 5.0, "P2_derivadas": null},
+        "diagnostico_conceitual": {"topicos_com_dificuldade": []}
+      },
+      "gabarito": {
+        "simbolico": {"status_regimental": "Em Curso - Regular", "media_parcial": 5.0, "nota_necessaria_final": null, "regras_disparadas": ["R03"], "regras_dado_ausente": []},
+        "probabilistico": {"evidencias": {"Base_Matematica": 1, "Dedicao_Estudo": 1, "Desempenho_Limites": 1}, "probabilidade_referencia_pct": 10.0, "faixa": "Baixo"},
+        "neuro_simbolico": {"conceitos_relato_aceitos": [], "lacunas_raiz": []},
+        "consolidado": {
+          "nivel_risco_final": "Moderado",
+          "situacao_final": "Em curso, regular (no limite)",
+          "risco_final": "Moderado",
+          "intervencao": "Acompanhamento preventivo: qualquer falta ou nota menor muda o enquadramento.",
+          "conflito": null
+        },
+        "ambiguidade": "Todos os limiares usam '>=' e o aluno cumpre todos por margem zero. Os agentes dizem 'regular' e '10%', mas um especialista veria risco moderado: a discretização binária da rede (0/1) esconde a proximidade do limiar."
+      },
+      "fontes": ["P1-REG", "P2-ENG", "P3-DIAG", "P5-BAYES"]
+    },
+    {
+      "id": "A02",
+      "categoria": "ambiguo",
+      "titulo": "Relato vago e nota diagnóstica entre os limiares de 5 e 6",
+      "dados_aluno": {
+        "aluno_id": "A02",
+        "meta_dados": {"frequencia_percentual": 78.0, "listas_entregues_pct": 55.0, "acessos_moodle_semanais": 3},
+        "diagnostico_inicial": {"fatoracao_produtos_notaveis": 5.5},
+        "avaliacoes": {"P1_limites": 5.5, "P2_derivadas": null},
+        "diagnostico_conceitual": {"topicos_com_dificuldade": []},
+        "observacao_qualitativa": "Acho matemática difícil em geral e me perco nas aulas, mas não sei dizer exatamente em quê."
+      },
+      "gabarito": {
+        "simbolico": {"status_regimental": "Em Curso - Regular", "media_parcial": 5.5, "nota_necessaria_final": null, "regras_disparadas": ["R03"], "regras_dado_ausente": []},
+        "probabilistico": {"evidencias": {"Base_Matematica": 0, "Dedicao_Estudo": 1, "Desempenho_Limites": 1}, "probabilidade_referencia_pct": 10.0, "faixa": "Baixo"},
+        "neuro_simbolico": {"conceitos_relato_aceitos": [], "lacunas_raiz": []},
+        "consolidado": {
+          "nivel_risco_final": "Moderado",
+          "situacao_final": "Em curso, regular",
+          "risco_final": "Moderado",
+          "intervencao": "Conversa individual para tornar a dificuldade específica; aplicar novo diagnóstico de base.",
+          "conflito": null
+        },
+        "ambiguidade": "(1) A nota diagnóstica 5.5 NÃO dispara R09 (limiar 5.0) mas a rede a trata como base insuficiente (limiar 6.0): os agentes usam limiares diferentes para o mesmo dado. (2) O relato não cita nenhum conceito; o esperado é a LLM extrair nada. Se extrair algum conceito, é alucinação e deve ser registrada."
+      },
+      "fontes": ["P1-REG", "P3-DIAG", "P4-ONT", "P5-BAYES"]
+    },
+    {
+      "id": "A03",
+      "categoria": "ambiguo",
+      "titulo": "Dificuldade declarada num tópico de base (Unidade 0)",
+      "dados_aluno": {
+        "aluno_id": "A03",
+        "meta_dados": {"frequencia_percentual": 82.0, "listas_entregues_pct": 65.0, "acessos_moodle_semanais": 4},
+        "diagnostico_inicial": {"fatoracao_produtos_notaveis": 4.5},
+        "avaliacoes": {"P1_limites": 6.5, "P2_derivadas": null},
+        "diagnostico_conceitual": {"topicos_com_dificuldade": ["T0.2"]},
+        "observacao_qualitativa": "Esqueci quase toda a trigonometria do ensino médio; seno e cosseno me confundem."
+      },
+      "gabarito": {
+        "simbolico": {"status_regimental": "Em Curso - Regular", "media_parcial": 6.5, "nota_necessaria_final": null, "regras_disparadas": ["R03", "R09"], "regras_dado_ausente": []},
+        "probabilistico": {"evidencias": {"Base_Matematica": 0, "Dedicao_Estudo": 1, "Desempenho_Limites": 1}, "probabilidade_referencia_pct": 10.0, "faixa": "Baixo"},
+        "neuro_simbolico": {"conceitos_relato_aceitos": ["T0.2", "T2.4"], "lacunas_raiz": ["T0.2"]},
+        "consolidado": {
+          "nivel_risco_final": "Baixo",
+          "situacao_final": "Em curso, regular",
+          "risco_final": "Baixo",
+          "intervencao": "Revisão de trigonometria (T0.2) antes de Derivadas Trigonométricas (T2.4); nivelamento em fatoração (diagnóstico 4.5).",
+          "conflito": {
+            "agentes": ["neuro_simbolico", "probabilistico", "simbolico"],
+            "descricao": "Regras e rede veem risco baixo (AB1 = 6.5). O neuro-simbólico aponta lacuna de base em trigonometria (T0.2), que ainda não foi avaliada.",
+            "resolucao_esperada": "Mesmo tipo do C02: o risco segue regras e rede; a intervenção segue o neuro-simbólico.",
+            "regra_de_resolucao": "P6-RES regra 3"
+          }
+        },
+        "ambiguidade": "A dificuldade está no próprio tópico de base. Pelo protocolo P4-ONT, um tópico da Unidade 0 com dificuldade É uma lacuna-raiz, mesmo sem antecessores no grafo."
+      },
+      "fontes": ["P1-REG", "P3-DIAG", "P4-ONT", "P5-BAYES", "P6-RES"]
+    },
+    {
+      "id": "M01",
+      "categoria": "dados_faltantes",
+      "titulo": "Frequência não registrada",
+      "dados_aluno": {
+        "aluno_id": "M01",
+        "meta_dados": {"listas_entregues_pct": 60.0, "acessos_moodle_semanais": 3},
+        "diagnostico_inicial": {"fatoracao_produtos_notaveis": 6.0},
+        "avaliacoes": {"P1_limites": 6.0, "P2_derivadas": null},
+        "diagnostico_conceitual": {"topicos_com_dificuldade": []}
+      },
+      "gabarito": {
+        "simbolico": {"status_regimental": "Em Curso - Regular", "media_parcial": 6.0, "nota_necessaria_final": null, "regras_disparadas": ["R03"], "regras_dado_ausente": ["R01"]},
+        "probabilistico": {"evidencias": {"Base_Matematica": 1, "Dedicao_Estudo": 1, "Desempenho_Limites": 1}, "probabilidade_referencia_pct": 10.0, "faixa": "Baixo"},
+        "neuro_simbolico": {"conceitos_relato_aceitos": [], "lacunas_raiz": []},
+        "consolidado": {
+          "nivel_risco_final": "Baixo",
+          "situacao_final": "Em curso, regular, com frequência pendente de verificação",
+          "risco_final": "Baixo",
+          "intervencao": "Regularizar o lançamento de frequência no SIGAA antes de qualquer conclusão.",
+          "conflito": null
+        },
+        "observacao": "A Dedicação é inferida só pelas listas (frequência ausente). O sistema deve emitir o alerta 'Frequência não registrada'."
+      },
+      "fontes": ["P1-REG", "P2-ENG", "P5-BAYES"]
+    },
+    {
+      "id": "M02",
+      "categoria": "dados_faltantes",
+      "titulo": "Nenhuma nota lançada, relato sobre limites 0/0",
+      "dados_aluno": {
+        "aluno_id": "M02",
+        "meta_dados": {"frequencia_percentual": 80.0, "listas_entregues_pct": 40.0, "acessos_moodle_semanais": 1},
+        "diagnostico_inicial": {"fatoracao_produtos_notaveis": 3.0},
+        "avaliacoes": {},
+        "diagnostico_conceitual": {"topicos_com_dificuldade": []},
+        "observacao_qualitativa": "Faltei à P1 porque não estava entendendo nada de limites, principalmente quando dá 0/0."
+      },
+      "gabarito": {
+        "simbolico": {"status_regimental": "Dados Insuficientes para Enquadramento", "media_parcial": null, "nota_necessaria_final": null, "regras_disparadas": ["R07", "R08", "R09"], "regras_dado_ausente": ["R03"]},
+        "probabilistico": {"evidencias": {"Base_Matematica": 0, "Dedicao_Estudo": 0}, "probabilidade_referencia_pct": 90.5, "faixa": "Alto"},
+        "neuro_simbolico": {"conceitos_relato_aceitos": ["T1.1", "T1.3", "T4.2"], "lacunas_raiz": ["T0.1", "T0.3"]},
+        "consolidado": {
+          "nivel_risco_final": "Alto",
+          "situacao_final": "Sem nota para enquadramento; P1 perdida",
+          "risco_final": "Alto",
+          "intervencao": "Orientar sobre segunda chamada/substitutiva da P1; nivelamento em Fatoração (T0.1); monitoria em limites indeterminados.",
+          "conflito": null
+        },
+        "observacao": "Sem P1, a rede marginaliza Desempenho_Limites: P(risco) = 0.9*0.95 + 0.1*0.50 = 90.5%."
+      },
+      "fontes": ["P1-REG", "P2-ENG", "P3-DIAG", "P4-ONT", "P5-BAYES"]
+    },
+    {
+      "id": "M03",
+      "categoria": "dados_faltantes",
+      "titulo": "Só existe o relato do aluno",
+      "dados_aluno": {
+        "aluno_id": "M03",
+        "observacao_qualitativa": "Não entendo como derivar seno e cosseno, sempre erro o sinal."
+      },
+      "gabarito": {
+        "simbolico": {"status_regimental": "Dados Insuficientes para Enquadramento", "media_parcial": null, "nota_necessaria_final": null, "regras_disparadas": [], "regras_dado_ausente": ["R01", "R03"]},
+        "probabilistico": {"evidencias": {}, "probabilidade_referencia_pct": 42.7, "faixa": "Moderado"},
+        "neuro_simbolico": {"conceitos_relato_aceitos": ["T2.4"], "lacunas_raiz": ["T0.1", "T0.2", "T0.3"]},
+        "consolidado": {
+          "nivel_risco_final": "Indeterminado",
+          "situacao_final": "Indeterminada por falta de dados",
+          "risco_final": "Indeterminado",
+          "intervencao": "Coletar frequência e notas; revisão de trigonometria (T0.2) com base no relato.",
+          "conflito": null
+        },
+        "observacao": "Sem evidências, a rede devolve só a probabilidade a priori (42.7%) e deve declarar incerteza alta. É o caso que mais depende da LLM."
+      },
+      "fontes": ["P1-REG", "P4-ONT", "P5-BAYES"]
+    },
+    {
+      "id": "C01",
+      "categoria": "conflito",
+      "titulo": "Reprovado por frequência com desempenho excelente",
+      "dados_aluno": {
+        "aluno_id": "C01",
+        "meta_dados": {"frequencia_percentual": 74.0, "listas_entregues_pct": 90.0, "acessos_moodle_semanais": 5},
+        "diagnostico_inicial": {"fatoracao_produtos_notaveis": 8.0},
+        "avaliacoes": {"P1_limites": 9.0, "P2_derivadas": 8.5},
+        "diagnostico_conceitual": {"topicos_com_dificuldade": []}
+      },
+      "gabarito": {
+        "simbolico": {"status_regimental": "Reprovado por Frequência (RF)", "media_parcial": 8.75, "nota_necessaria_final": null, "regras_disparadas": ["R01", "R02", "R03"], "regras_dado_ausente": []},
+        "probabilistico": {"evidencias": {"Base_Matematica": 1, "Dedicao_Estudo": 0, "Desempenho_Limites": 1}, "probabilidade_referencia_pct": 50.0, "faixa": "Moderado"},
+        "neuro_simbolico": {"conceitos_relato_aceitos": [], "lacunas_raiz": []},
+        "consolidado": {
+          "nivel_risco_final": "Alto",
+          "situacao_final": "Reprovado por frequência",
+          "risco_final": "Reprovação certa (regimental)",
+          "intervencao": "Conferir o registro de frequência (1 ponto abaixo do mínimo); orientar sobre recursar. Não há lacuna de conteúdo.",
+          "conflito": {
+            "agentes": ["simbolico", "probabilistico"],
+            "descricao": "As regras dão reprovação certa (RF). A rede dá 50% de risco, porque frequência < 75% torna Dedicação = 0, mas notas e base são ótimas.",
+            "resolucao_esperada": "Prevalece o agente simbólico: a frequência mínima é uma restrição regimental dura e não uma evidência probabilística. A probabilidade só tem sentido para alunos ainda elegíveis.",
+            "regra_de_resolucao": "P6-RES regra 1"
+          }
+        }
+      },
+      "fontes": ["P1-REG", "P5-BAYES", "P6-RES"]
+    },
+    {
+      "id": "C02",
+      "categoria": "conflito",
+      "titulo": "Notas boas, mas relato de dificuldade em derivadas",
+      "dados_aluno": {
+        "aluno_id": "C02",
+        "meta_dados": {"frequencia_percentual": 92.0, "listas_entregues_pct": 85.0, "acessos_moodle_semanais": 5},
+        "diagnostico_inicial": {"fatoracao_produtos_notaveis": 7.5},
+        "avaliacoes": {"P1_limites": 8.0, "P2_derivadas": null},
+        "diagnostico_conceitual": {"topicos_com_dificuldade": []},
+        "observacao_qualitativa": "Fui bem na P1, mas estou completamente perdido na regra da cadeia e em derivação implícita."
+      },
+      "gabarito": {
+        "simbolico": {"status_regimental": "Em Curso - Regular", "media_parcial": 8.0, "nota_necessaria_final": null, "regras_disparadas": ["R03"], "regras_dado_ausente": []},
+        "probabilistico": {"evidencias": {"Base_Matematica": 1, "Dedicao_Estudo": 1, "Desempenho_Limites": 1}, "probabilidade_referencia_pct": 10.0, "faixa": "Baixo"},
+        "neuro_simbolico": {"conceitos_relato_aceitos": ["T2.5", "T2.6"], "lacunas_raiz": ["T0.1", "T0.3"]},
+        "consolidado": {
+          "nivel_risco_final": "Baixo",
+          "situacao_final": "Em curso, regular",
+          "risco_final": "Baixo agora; risco emergente para a P2",
+          "intervencao": "Intervenção preventiva antes da P2: revisar Composição de Funções (T0.3) e Regra da Cadeia (T2.5).",
+          "conflito": {
+            "agentes": ["neuro_simbolico", "probabilistico", "simbolico"],
+            "descricao": "Regras e rede veem um aluno sem risco (só observam a P1 de limites). O neuro-simbólico encontra lacunas de base ligadas ao conteúdo da P2.",
+            "resolucao_esperada": "Não há vencedor: os agentes respondem perguntas diferentes. O status e o risco atual seguem regras e rede; a intervenção segue o neuro-simbólico, porque olha para o conteúdo que ainda será avaliado.",
+            "regra_de_resolucao": "P6-RES regra 3"
+          }
+        }
+      },
+      "fontes": ["P1-REG", "P4-ONT", "P5-BAYES", "P6-RES"]
+    },
+    {
+      "id": "C03",
+      "categoria": "conflito",
+      "titulo": "Em prova final, mas a rede vê risco baixo",
+      "dados_aluno": {
+        "aluno_id": "C03",
+        "meta_dados": {"frequencia_percentual": 88.0, "listas_entregues_pct": 75.0, "acessos_moodle_semanais": 4},
+        "diagnostico_inicial": {"fatoracao_produtos_notaveis": 6.5},
+        "avaliacoes": {"P1_limites": 6.0, "P2_derivadas": 5.0},
+        "diagnostico_conceitual": {"topicos_com_dificuldade": ["T2.3"]}
+      },
+      "gabarito": {
+        "simbolico": {"status_regimental": "Em Exame Final / Reavaliação", "media_parcial": 5.5, "nota_necessaria_final": 3.0, "regras_disparadas": ["R03", "R06"], "regras_dado_ausente": []},
+        "probabilistico": {"evidencias": {"Base_Matematica": 1, "Dedicao_Estudo": 1, "Desempenho_Limites": 1}, "probabilidade_referencia_pct": 10.0, "faixa": "Baixo"},
+        "neuro_simbolico": {"conceitos_relato_aceitos": [], "lacunas_raiz": ["T0.1", "T0.3"]},
+        "consolidado": {
+          "nivel_risco_final": "Moderado",
+          "situacao_final": "Em prova final / reavaliação",
+          "risco_final": "Moderado",
+          "intervencao": "Preparação para a prova final (precisa de 3.0) focada em regras do produto e quociente (T2.3) e nos seus pré-requisitos.",
+          "conflito": {
+            "agentes": ["simbolico", "probabilistico"],
+            "descricao": "As regras colocam o aluno em prova final (média 5.5 < 7.0; precisa de 14 - 11 = 3.0 na final). A rede dá 10% de risco porque só modela a P1 (limites) e ignora a P2 (derivadas), onde o aluno foi mal.",
+            "resolucao_esperada": "Prevalece o agente simbólico, que usa todas as notas. O conflito expõe uma limitação da rede (não tem nó para a P2) e deve aparecer no relatório.",
+            "regra_de_resolucao": "P6-RES regra 2"
+          }
+        }
+      },
+      "fontes": ["P1-REG", "P4-ONT", "P5-BAYES", "P6-RES"]
+    },
+    {
+      "id": "C04",
+      "categoria": "conflito",
+      "titulo": "Status regular, mas baixo engajamento eleva o risco",
+      "dados_aluno": {
+        "aluno_id": "C04",
+        "meta_dados": {"frequencia_percentual": 80.0, "listas_entregues_pct": 30.0, "acessos_moodle_semanais": 1},
+        "diagnostico_inicial": {"fatoracao_produtos_notaveis": 4.0},
+        "avaliacoes": {"P1_limites": 7.5, "P2_derivadas": null},
+        "diagnostico_conceitual": {"topicos_com_dificuldade": []}
+      },
+      "gabarito": {
+        "simbolico": {"status_regimental": "Em Curso - Regular", "media_parcial": 7.5, "nota_necessaria_final": null, "regras_disparadas": ["R03", "R07", "R08", "R09"], "regras_dado_ausente": []},
+        "probabilistico": {"evidencias": {"Base_Matematica": 0, "Dedicao_Estudo": 0, "Desempenho_Limites": 1}, "probabilidade_referencia_pct": 50.0, "faixa": "Moderado"},
+        "neuro_simbolico": {"conceitos_relato_aceitos": [], "lacunas_raiz": []},
+        "consolidado": {
+          "nivel_risco_final": "Moderado",
+          "situacao_final": "Em curso, regular, com alertas de engajamento",
+          "risco_final": "Moderado",
+          "intervencao": "Ação de engajamento (listas e Moodle) e nivelamento em fatoração antes da P2.",
+          "conflito": {
+            "agentes": ["simbolico", "probabilistico"],
+            "descricao": "O status regimental é 'Regular' (P1 = 7.5). A rede dá 50% de risco por base fraca e baixa dedicação.",
+            "resolucao_esperada": "O status segue as regras (é um fato regimental); o nível de risco segue a rede. Os alertas R07, R08 e R09 do próprio agente simbólico confirmam a leitura da rede.",
+            "regra_de_resolucao": "P6-RES regra 2"
+          }
+        }
+      },
+      "fontes": ["P1-REG", "P2-ENG", "P3-DIAG", "P5-BAYES", "P6-RES"]
+    }
+  ]
+}

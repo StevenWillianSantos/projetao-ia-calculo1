@@ -1,0 +1,30 @@
+﻿unidade,id_assunto,assunto,pre_requisitos
+Unidade 0,T0.1,Fatoração e Produtos Notáveis,
+Unidade 0,T0.2,Trigonometria e Círculo Trigonométrico,
+Unidade 0,T0.3,Conceito de Função e Composição de Funções,
+Unidade 1,T1.1,O limite de uma função,T0.3
+Unidade 1,T1.2,Limites laterais e limites infinitos,T1.1
+Unidade 1,T1.3,Cálculo usando as propriedades dos limites,T0.1;T1.1
+Unidade 1,T1.4,Função maior inteiro e Teorema do Confronto,T1.1
+Unidade 1,T1.5,Continuidade,T1.2;T1.3
+Unidade 1,T1.6,"Teorema do Valor Intermediário, Limites no infinito e Assíntotas horizontais",T1.5
+Unidade 1,T1.7,Derivadas e taxas de variação,T1.3;T1.5
+Unidade 2,T2.1,A derivada como uma função,T1.7
+Unidade 2,T2.2,Derivadas de funções polinomiais e exponenciais,T2.1
+Unidade 2,T2.3,As regras do produto e quociente,T2.2
+Unidade 2,T2.4,Derivadas das funções trigonométricas,T0.2;T2.2
+Unidade 2,T2.5,Regra da Cadeia,T0.3;T2.3
+Unidade 2,T2.6,Derivação implícita,T2.5
+Unidade 2,T2.7,Derivadas das funções trigonométricas inversas,T2.4;T2.6
+Unidade 3,T3.1,Derivada das funções logarítmicas,T2.5
+Unidade 3,T3.2,Derivação logarítmica e o número e como limite,T3.1
+Unidade 3,T3.3,Taxas relacionadas,T2.5;T2.6
+Unidade 3,T3.4,Aproximações lineares e diferenciais,T2.1
+Unidade 3,T3.5,Funções hiperbólicas,T2.2
+Unidade 3,T3.6,Valores Máximos e Mínimos,T2.1;T1.6
+Unidade 3,T3.7,Teorema de Rolle e Teorema do Valor Médio,T1.5;T3.6
+Unidade 4,T4.1,Como as derivadas afetam a forma dos gráficos,T3.6;T3.7
+Unidade 4,T4.2,Formas indeterminadas e Regra de L'Hôpital,T1.3;T2.1
+Unidade 4,T4.3,Resumo do Esboço de Curvas,T1.6;T4.1
+Unidade 4,T4.4,Problemas de otimização,T3.6;T4.1
+Unidade 4,T4.5,Primitivas (Antiderivadas),T2.2;T2.5
