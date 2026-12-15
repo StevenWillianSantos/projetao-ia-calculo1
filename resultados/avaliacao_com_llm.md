@@ -1,6 +1,6 @@
 # Resultados da base de casos (com_llm)
 
-Gerado em 03/12/2026 22:37 por `avaliar_casos.py`. ✅ = igual ao gabarito, ❌ = diferente, ➖ = não avaliável neste modo.
+Gerado em 15/12/2026 14:35 por `avaliar_casos.py`. ✅ = igual ao gabarito, ❌ = diferente, ➖ = não avaliável neste modo.
 
 ## Conferência por caso
 
